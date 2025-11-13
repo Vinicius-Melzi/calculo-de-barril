@@ -1,0 +1,17 @@
+body{
+    text-align: center;
+    font-size: 1.2rem;
+    color: rgb(0, 0, 0);
+    background-color: color-mix(in srgb, gold 65%, grey 35%);
+}
+
+label, input{
+    border-radius: 8px;
+    padding: 2px 2px 1px;
+    color: black;
+}
+
+button{
+    border-radius: 8px;
+    padding: auto;
+}
