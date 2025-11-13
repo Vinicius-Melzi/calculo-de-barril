@@ -1,0 +1,31 @@
+1) Identificar as configurações de hardware do computador que seja capaz de executar o programa de
+cálculo para solucionar o problema.
+
+1 – processador: Intel64 Family 6 Model 191 Stepping 2 GenuineIntel
+2 – Memória física total (RAM): 16 GB
+3 – Tipo de sistema:  x64-based PC
+
+
+2) Identificar os softwares básicos em relação ao hardware necessários para a execução dos algoritmos
+e interface do usuário com o programa.
+
+1 – Sistema Operacional: Microsoft Windows 11/ versão: 10.0.26100 N/A compilação 26100
+2 - Node.js/ versão: 22.12.0
+3 - Google Chrome - Versão 141.0.7390.67 
+
+3) Identificar quais as tecnologias a serem empregadas na criação do algoritmo e da interface.
+
+1 - HTML
+2 - Javascript
+3 - CSS
+
+
+4) Planejar quais as funções que o técnico que vai implementar no programa para realizar os cálculos.
+
+calcularVolGaf
+calcularVolbar
+calcularCustoBar
+
+5) Identificar qual a ferramenta de programação necessária para desenvolver os algoritmos ( IDE ).
+
+Visual Studio Code – VSCode – versão 1.96.1
